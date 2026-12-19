@@ -99,7 +99,7 @@ blockquote{border-left:4px solid var(--warna-aksen);margin:0 0 calc(var(--jarak)
 .site-footer p{margin:0 0 var(--jarak)}
 
 /* responsif */
-@media (min-width:768px){
+@media (min-width:360px){
   h1{font-size:2.5rem}
   .nav-toggle{display:none}
   nav{width:auto}
