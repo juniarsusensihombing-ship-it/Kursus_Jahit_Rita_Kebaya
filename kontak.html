@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Website Kursus Jahit Rita Kebaya, tempat kursus menjahit di Sipoholon, Tapanuli Utara.">
+<title>Kontak dan Tim | Kursus Jahit Rita Kebaya</title>
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Lewati ke konten</a>
+<header class="site-header">
+<div class="container bar">
+<a class="brand" href="index.html"><img src="assets/img/logo.svg" alt="Logo Kursus Jahit Rita Kebaya" width="40" height="40"><span>Kursus Jahit Rita Kebaya</span></a>
+<button class="nav-toggle" aria-expanded="false" aria-controls="menu">Menu</button>
+<nav aria-label="Navigasi utama"><ul id="menu" class="menu"><li><a href="index.html">Beranda</a></li><li><a href="tentang.html">Tentang</a></li><li><a href="katalog.html">Katalog</a></li><li><a href="detail.html">Detail</a></li><li><a href="galeri.html">Galeri</a></li><li><a href="fitur.html">Fitur</a></li><li><a href="kontak.html" aria-current="page">Kontak</a></li></ul></nav>
+</div>
+</header>
+<main id="main">
+<section>
+<div class="container">
+<h1>Kontak dan Tim</h1>
+<form id="form-kontak" novalidate>
+<div class="field"><label for="nama">Nama</label><input type="text" id="nama" name="nama" autocomplete="name"><p class="error" id="err-nama"></p></div>
+<div class="field"><label for="kontak">Nomor HP</label><input type="tel" id="kontak" name="kontak" autocomplete="tel" placeholder="08123456789"><p class="error" id="err-kontak"></p></div>
+<div class="field"><label for="pesan">Pesan</label><textarea id="pesan" name="pesan" rows="4"></textarea><p class="error" id="err-pesan"></p></div>
+<button type="submit" class="btn btn-secondary">Kirim pesan</button>
+<p id="status" role="status"></p>
+</form>
+</div>
+</section>
+<section class="alt">
+<div class="container">
+<h2>Pesan terkirim</h2>
+<div id="daftar-pesan"></div>
+</div>
+</section>
+<section>
+<div class="container">
+<h2>Profil tim</h2>
+<div class="tim">
+<article><h3>Putri Ambarita</h3><p>NIM: (isi NIM)</p><p>Bagian: beranda, katalog, detail, dan README.</p><p><a href="https://github.com/">Repositori GitHub</a></p></article>
+<article><h3>Juniar Sihombing</h3><p>NIM: (isi NIM)</p><p>Bagian: galeri, fitur keranjang, kontak, dan CSS.</p><p><a href="https://github.com/">Repositori GitHub</a></p></article>
+</div>
+</div>
+</section>
+</main>
+<footer class="site-footer">
+<div class="container">
+<p>&copy; 2026 Kursus Jahit Rita Kebaya. UAS Pemrograman Web, Ilmu Komputer, Semester 3.</p>
+<p>Jl. Balige Km. 11, Desa/Kel. Sipahutar, Kec. Sipoholon, Kab. Tapanuli Utara, Sumatera Utara 22452.</p>
+</div>
+</footer>
+<script src="data/katalog.js"></script>
+<script src="assets/js/main.js"></script>
+<script src="assets/js/kontak.js"></script>
+</body>
+</html>
